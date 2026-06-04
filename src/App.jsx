@@ -4,6 +4,7 @@ import React, { Suspense } from "react";
 import AuthLayout from "./layouts/AuthLayout";
 import Loading from "./components/Loading";
 import Components from "./pages/Components";
+import FiturXYZ from "./pages/FiturXYZ";
 
 // 🔥 Lazy pages
 const Dashboard = React.lazy(() => import("./pages/Dashboard"));
@@ -29,12 +30,9 @@ const MainLayout = React.lazy(() => import("./layouts/MainLayout"));
 function App() {
   return (
     <Suspense fallback={<Loading />}>
-      
       <Routes>
-
         {/* Layout utama */}
         <Route element={<MainLayout />}>
-
           <Route path="/" element={<Dashboard />} />
 
           <Route path="/orders" element={<Orders />} />
@@ -52,6 +50,7 @@ function App() {
 
           <Route path="/components" element={<Components />} />
 
+          <Route path="/fitur-xyz" element={<FiturXYZ />} />
         </Route>
 
         {/* Error pages */}
@@ -106,9 +105,8 @@ function App() {
           <Route path="/register" element={<Register />} />
           <Route path="/forgot" element={<Forgot />} />
         </Route>
-
       </Routes>
-   </Suspense>
+    </Suspense>
   );
 }
 

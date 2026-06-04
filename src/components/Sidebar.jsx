@@ -51,6 +51,10 @@ export default function Sidebar() {
                         <FaBox /> Components
                     </NavLink>
 
+                    <NavLink to="/fitur-xyz" className={menuClass}>
+                        <FaBox /> Fitur XYZ
+                    </NavLink>
+
                 </ul>
 
                 {/* ERROR MENU */}
