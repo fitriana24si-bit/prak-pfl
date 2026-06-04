@@ -1,4 +1,4 @@
-import "./assets/tailwind.css";
+
 import { Route, Routes } from "react-router-dom";
 import React, { Suspense } from "react";
 import AuthLayout from "./layouts/AuthLayout";
