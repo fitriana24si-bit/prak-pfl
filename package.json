@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
   "name": "ana-apps",
+=======
+  "name": "anvra-app",
+>>>>>>> 29b67e3233e569c25254d143535a123033010bea
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -10,6 +14,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
+<<<<<<< HEAD
     "@fontsource-variable/geist": "^5.2.9",
     "@supabase/supabase-js": "^2.108.2",
     "@tailwindcss/vite": "^4.2.2",
@@ -38,5 +43,20 @@
     "eslint-plugin-react-refresh": "^0.4.24",
     "globals": "^16.5.0",
     "vite": "^7.3.1"
+=======
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.4",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.1",
+    "eslint": "^9.39.4",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.5.2",
+    "globals": "^17.4.0",
+    "vite": "^8.0.1"
+>>>>>>> 29b67e3233e569c25254d143535a123033010bea
   }
 }
